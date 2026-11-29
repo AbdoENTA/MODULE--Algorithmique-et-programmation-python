@@ -1,0 +1,291 @@
+PWD c:/Users/ABDO/Desktop/latex
+INPUT c:/texlive/2026/texmf.cnf
+INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT c:/Users/ABDO/Desktop/latex/tous les tp.tex
+OUTPUT tous les tp.log
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+INPUT c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+INPUT c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1000.tfm
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx
+INPUT c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+INPUT ./tous les tp.aux
+INPUT ./tous les tp.aux
+INPUT tous les tp.aux
+OUTPUT tous les tp.aux
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1728.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1728.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1200.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm1440.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1440.tfm
+INPUT ./photo TP1/ex1.png
+INPUT ./photo TP1/ex1.png
+INPUT ./photo TP1/ex1.png
+INPUT ./photo TP1/ex1.png
+OUTPUT tous les tp.pdf
+INPUT ./photo TP1/ex1.png
+INPUT ./photo TP1/ex2.png
+INPUT ./photo TP1/ex2.png
+INPUT ./photo TP1/ex2.png
+INPUT ./photo TP1/ex2.png
+INPUT ./photo TP1/ex2.png
+INPUT ./photo TP1/ex3.png
+INPUT ./photo TP1/ex3.png
+INPUT ./photo TP1/ex3.png
+INPUT ./photo TP1/ex3.png
+INPUT ./photo TP1/ex3.png
+INPUT ./photo TP1/ex4.png
+INPUT ./photo TP1/ex4.png
+INPUT ./photo TP1/ex4.png
+INPUT ./photo TP1/ex4.png
+INPUT ./photo TP1/ex4.png
+INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
+INPUT ./photo TP1/ex5.png
+INPUT ./photo TP1/ex5.png
+INPUT ./photo TP1/ex5.png
+INPUT ./photo TP1/ex5.png
+INPUT ./photo TP1/ex5.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1440.tfm
+INPUT ./photo TP1/ex6.png
+INPUT ./photo TP1/ex6.png
+INPUT ./photo TP1/ex6.png
+INPUT ./photo TP1/ex6.png
+INPUT ./photo TP1/ex6.png
+INPUT ./photo TP1/ex7.png
+INPUT ./photo TP1/ex7.png
+INPUT ./photo TP1/ex7.png
+INPUT ./photo TP1/ex7.png
+INPUT ./photo TP1/ex7.png
+INPUT ./photo TP1/ex8.png
+INPUT ./photo TP1/ex8.png
+INPUT ./photo TP1/ex8.png
+INPUT ./photo TP1/ex8.png
+INPUT ./photo TP1/ex8.png
+INPUT ./photo TP1/ex9.png
+INPUT ./photo TP1/ex9.png
+INPUT ./photo TP1/ex9.png
+INPUT ./photo TP1/ex9.png
+INPUT ./photo TP1/ex9.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
+INPUT ./photo TP1/ex10.png
+INPUT ./photo TP1/ex10.png
+INPUT ./photo TP1/ex10.png
+INPUT ./photo TP1/ex10.png
+INPUT ./photo TP1/ex10.png
+INPUT ./photo TP1/ex11.png
+INPUT ./photo TP1/ex11.png
+INPUT ./photo TP1/ex11.png
+INPUT ./photo TP1/ex11.png
+INPUT ./photo TP1/ex11.png
+INPUT ./photo TP1/ex12.png
+INPUT ./photo TP1/ex12.png
+INPUT ./photo TP1/ex12.png
+INPUT ./photo TP1/ex12.png
+INPUT ./photo TP1/ex12.png
+INPUT ./photo TP1/ex13.png
+INPUT ./photo TP1/ex13.png
+INPUT ./photo TP1/ex13.png
+INPUT ./photo TP1/ex13.png
+INPUT ./photo TP1/ex13.png
+INPUT ./photo TP1/ex14.png
+INPUT ./photo TP1/ex14.png
+INPUT ./photo TP1/ex14.png
+INPUT ./photo TP1/ex14.png
+INPUT ./photo TP1/ex14.png
+INPUT ./photo TP2/ex1.png
+INPUT ./photo TP2/ex1.png
+INPUT ./photo TP2/ex1.png
+INPUT ./photo TP2/ex1.png
+INPUT ./photo TP2/ex1.png
+INPUT ./photo TP2/ex2.png
+INPUT ./photo TP2/ex2.png
+INPUT ./photo TP2/ex2.png
+INPUT ./photo TP2/ex2.png
+INPUT ./photo TP2/ex2.png
+INPUT ./photo TP2/ex3.png
+INPUT ./photo TP2/ex3.png
+INPUT ./photo TP2/ex3.png
+INPUT ./photo TP2/ex3.png
+INPUT ./photo TP2/ex3.png
+INPUT ./photo TP2/ex4.png
+INPUT ./photo TP2/ex4.png
+INPUT ./photo TP2/ex4.png
+INPUT ./photo TP2/ex4.png
+INPUT ./photo TP2/ex4.png
+INPUT ./photo TP2/ex5.png
+INPUT ./photo TP2/ex5.png
+INPUT ./photo TP2/ex5.png
+INPUT ./photo TP2/ex5.png
+INPUT ./photo TP2/ex5.png
+INPUT ./photo TP2/ex6.png
+INPUT ./photo TP2/ex6.png
+INPUT ./photo TP2/ex6.png
+INPUT ./photo TP2/ex6.png
+INPUT ./photo TP2/ex6.png
+INPUT ./photo TP2/ex7.png
+INPUT ./photo TP2/ex7.png
+INPUT ./photo TP2/ex7.png
+INPUT ./photo TP2/ex7.png
+INPUT ./photo TP2/ex7.png
+INPUT ./photo TP2/ex8.png
+INPUT ./photo TP2/ex8.png
+INPUT ./photo TP2/ex8.png
+INPUT ./photo TP2/ex8.png
+INPUT ./photo TP2/ex8.png
+INPUT ./photo TP2/ex9.png
+INPUT ./photo TP2/ex9.png
+INPUT ./photo TP2/ex9.png
+INPUT ./photo TP2/ex9.png
+INPUT ./photo TP2/ex9.png
+INPUT ./photo TP2/ex10.png
+INPUT ./photo TP2/ex10.png
+INPUT ./photo TP2/ex10.png
+INPUT ./photo TP2/ex10.png
+INPUT ./photo TP2/ex10.png
+INPUT ./photo TP2/ex11.png
+INPUT ./photo TP2/ex11.png
+INPUT ./photo TP2/ex11.png
+INPUT ./photo TP2/ex11.png
+INPUT ./photo TP2/ex11.png
+INPUT ./photo TP2/ex12.png
+INPUT ./photo TP2/ex12.png
+INPUT ./photo TP2/ex12.png
+INPUT ./photo TP2/ex12.png
+INPUT ./photo TP2/ex12.png
+INPUT ./photo TP3/ex1.png
+INPUT ./photo TP3/ex1.png
+INPUT ./photo TP3/ex1.png
+INPUT ./photo TP3/ex1.png
+INPUT ./photo TP3/ex1.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1440.tfm
+INPUT ./photo TP3/ex2.png
+INPUT ./photo TP3/ex2.png
+INPUT ./photo TP3/ex2.png
+INPUT ./photo TP3/ex2.png
+INPUT ./photo TP3/ex2.png
+INPUT ./photo TP3/ex3.png
+INPUT ./photo TP3/ex3.png
+INPUT ./photo TP3/ex3.png
+INPUT ./photo TP3/ex3.png
+INPUT ./photo TP3/ex3.png
+INPUT ./photo TP3/ex4.png
+INPUT ./photo TP3/ex4.png
+INPUT ./photo TP3/ex4.png
+INPUT ./photo TP3/ex4.png
+INPUT ./photo TP3/ex4.png
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecti1440.tfm
+INPUT ./photo TP3/ex5.png
+INPUT ./photo TP3/ex5.png
+INPUT ./photo TP3/ex5.png
+INPUT ./photo TP3/ex5.png
+INPUT ./photo TP3/ex5.png
+INPUT ./photo TP3/ex6.png
+INPUT ./photo TP3/ex6.png
+INPUT ./photo TP3/ex6.png
+INPUT ./photo TP3/ex6.png
+INPUT ./photo TP3/ex6.png
+INPUT ./photo TP3/ex7.png
+INPUT ./photo TP3/ex7.png
+INPUT ./photo TP3/ex7.png
+INPUT ./photo TP3/ex7.png
+INPUT ./photo TP3/ex7.png
+INPUT ./photo TP3/ex8.png
+INPUT ./photo TP3/ex8.png
+INPUT ./photo TP3/ex8.png
+INPUT ./photo TP3/ex8.png
+INPUT ./photo TP3/ex8.png
+INPUT ./photo TP3/ex9.png
+INPUT ./photo TP3/ex9.png
+INPUT ./photo TP3/ex9.png
+INPUT ./photo TP3/ex9.png
+INPUT ./photo TP3/ex9.png
+INPUT ./photo TP3/ex10.png
+INPUT ./photo TP3/ex10.png
+INPUT ./photo TP3/ex10.png
+INPUT ./photo TP3/ex10.png
+INPUT ./photo TP3/ex10.png
+INPUT ./photo TP3/ex11.png
+INPUT ./photo TP3/ex11.png
+INPUT ./photo TP3/ex11.png
+INPUT ./photo TP3/ex11.png
+INPUT ./photo TP3/ex11.png
+INPUT ./photo TP4/ex1.png
+INPUT ./photo TP4/ex1.png
+INPUT ./photo TP4/ex1.png
+INPUT ./photo TP4/ex1.png
+INPUT ./photo TP4/ex1.png
+INPUT ./photo TP4/ex2.png
+INPUT ./photo TP4/ex2.png
+INPUT ./photo TP4/ex2.png
+INPUT ./photo TP4/ex2.png
+INPUT ./photo TP4/ex2.png
+INPUT ./photo TP4/ex3.png
+INPUT ./photo TP4/ex3.png
+INPUT ./photo TP4/ex3.png
+INPUT ./photo TP4/ex3.png
+INPUT ./photo TP4/ex3.png
+INPUT ./photo TP4/ex5.png
+INPUT ./photo TP4/ex5.png
+INPUT ./photo TP4/ex5.png
+INPUT ./photo TP4/ex5.png
+INPUT ./photo TP4/ex5.png
+INPUT tous les tp.aux
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1440.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1440.pfb

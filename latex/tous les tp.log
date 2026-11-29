@@ -1,0 +1,421 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.5)  19 NOV 2026 23:34
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/ABDO/Desktop/latex/tous les tp.tex"
+(c:/Users/ABDO/Desktop/latex/tous les tp.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+(c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+) (c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count284
+\Gm@cntv=\count285
+\c@Gm@tempcnt=\count286
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks18
+) (c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen159
+\Gin@req@width=\dimen160
+) (c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count287
+) (./tous les tp.aux)
+\openout1 = `"tous les tp.aux"'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
+LaTeX Font Info:    ... okay on input line 7.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
+* v-part:(T,H,B)=(42.67912pt, 745.46222pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=512.14963pt
+* \textheight=745.46222pt
+* \oddsidemargin=-29.59087pt
+* \evensidemargin=-29.59087pt
+* \topmargin=-66.59087pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=57.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count288
+\scratchdimen=\dimen161
+\scratchbox=\box53
+\nofMPsegments=\count289
+\nofMParguments=\count290
+\everyMPshowfont=\toks19
+\MPscratchCnt=\count291
+\MPscratchDim=\dimen162
+\MPnumerator=\count292
+\makeMPintoPDFobject=\count293
+\everyMPtoPDFconversion=\toks20
+) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+
+LaTeX Warning: No \author given.
+
+<photo TP1/ex1.png, id=1, 280.04625pt x 88.53075pt>
+File: photo TP1/ex1.png Graphic file (type png)
+<use photo TP1/ex1.png>
+Package pdftex.def Info: photo TP1/ex1.png  used on input line 20.
+(pdftex.def)             Requested size: 284.52756pt x 89.95161pt.
+<photo TP1/ex2.png, id=3, 470.9595pt x 109.6095pt>
+File: photo TP1/ex2.png Graphic file (type png)
+<use photo TP1/ex2.png>
+Package pdftex.def Info: photo TP1/ex2.png  used on input line 30.
+(pdftex.def)             Requested size: 284.52756pt x 66.22278pt.
+<photo TP1/ex3.png, id=4, 293.29575pt x 131.2905pt>
+File: photo TP1/ex3.png Graphic file (type png)
+<use photo TP1/ex3.png>
+Package pdftex.def Info: photo TP1/ex3.png  used on input line 42.
+(pdftex.def)             Requested size: 284.52756pt x 127.36964pt.
+<photo TP1/ex4.png, id=5, 464.937pt x 107.2005pt>
+File: photo TP1/ex4.png Graphic file (type png)
+<use photo TP1/ex4.png>
+Package pdftex.def Info: photo TP1/ex4.png  used on input line 52.
+(pdftex.def)             Requested size: 284.52756pt x 65.60648pt.
+[1
+
+{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc} <./photo TP1/ex1.png> <./photo TP1/ex2.png> <./photo TP1/ex3.png>]
+<photo TP1/ex5.png, id=21, 340.8735pt x 90.93974pt>
+File: photo TP1/ex5.png Graphic file (type png)
+<use photo TP1/ex5.png>
+Package pdftex.def Info: photo TP1/ex5.png  used on input line 67.
+(pdftex.def)             Requested size: 284.52756pt x 75.91289pt.
+<photo TP1/ex6.png, id=22, 380.622pt x 118.041pt>
+File: photo TP1/ex6.png Graphic file (type png)
+<use photo TP1/ex6.png>
+Package pdftex.def Info: photo TP1/ex6.png  used on input line 85.
+(pdftex.def)             Requested size: 284.52756pt x 88.24413pt.
+<photo TP1/ex7.png, id=23, 281.25075pt x 146.34676pt>
+File: photo TP1/ex7.png Graphic file (type png)
+<use photo TP1/ex7.png>
+Package pdftex.def Info: photo TP1/ex7.png  used on input line 100.
+(pdftex.def)             Requested size: 284.52756pt x 148.05022pt.
+ [2 <./photo TP1/ex4.png> <./photo TP1/ex5.png> <./photo TP1/ex6.png>]
+<photo TP1/ex8.png, id=31, 519.1395pt x 118.041pt>
+File: photo TP1/ex8.png Graphic file (type png)
+<use photo TP1/ex8.png>
+Package pdftex.def Info: photo TP1/ex8.png  used on input line 118.
+(pdftex.def)             Requested size: 284.52756pt x 64.69579pt.
+<photo TP1/ex9.png, id=32, 334.851pt x 76.48575pt>
+File: photo TP1/ex9.png Graphic file (type png)
+<use photo TP1/ex9.png>
+Package pdftex.def Info: photo TP1/ex9.png  used on input line 132.
+(pdftex.def)             Requested size: 284.52756pt x 64.99216pt.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 142.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 142.
+<photo TP1/ex10.png, id=33, 323.40825pt x 64.44075pt>
+File: photo TP1/ex10.png Graphic file (type png)
+<use photo TP1/ex10.png>
+Package pdftex.def Info: photo TP1/ex10.png  used on input line 147.
+(pdftex.def)             Requested size: 284.52756pt x 56.69327pt.
+ [3 <./photo TP1/ex7.png> <./photo TP1/ex8.png> <./photo TP1/ex9.png> <./photo TP1/ex10.png>]
+<photo TP1/ex11.png, id=44, 376.40625pt x 115.02975pt>
+File: photo TP1/ex11.png Graphic file (type png)
+<use photo TP1/ex11.png>
+Package pdftex.def Info: photo TP1/ex11.png  used on input line 166.
+(pdftex.def)             Requested size: 284.52756pt x 86.95837pt.
+<photo TP1/ex12.png, id=45, 296.307pt x 107.2005pt>
+File: photo TP1/ex12.png Graphic file (type png)
+<use photo TP1/ex12.png>
+Package pdftex.def Info: photo TP1/ex12.png  used on input line 178.
+(pdftex.def)             Requested size: 284.52756pt x 102.94728pt.
+<photo TP1/ex13.png, id=46, 305.34074pt x 138.5175pt>
+File: photo TP1/ex13.png Graphic file (type png)
+<use photo TP1/ex13.png>
+Package pdftex.def Info: photo TP1/ex13.png  used on input line 202.
+(pdftex.def)             Requested size: 284.52756pt x 129.08624pt.
+ [4 <./photo TP1/ex11.png> <./photo TP1/ex12.png> <./photo TP1/ex13.png>]
+<photo TP1/ex14.png, id=53, 290.2845pt x 103.587pt>
+File: photo TP1/ex14.png Graphic file (type png)
+<use photo TP1/ex14.png>
+Package pdftex.def Info: photo TP1/ex14.png  used on input line 219.
+(pdftex.def)             Requested size: 284.52756pt x 101.53352pt.
+<photo TP2/ex1.png, id=54, 374.5995pt x 172.2435pt>
+File: photo TP2/ex1.png Graphic file (type png)
+<use photo TP2/ex1.png>
+Package pdftex.def Info: photo TP2/ex1.png  used on input line 235.
+(pdftex.def)             Requested size: 284.52756pt x 130.82756pt.
+<photo TP2/ex2.png, id=55, 272.81924pt x 138.5175pt>
+File: photo TP2/ex2.png Graphic file (type png)
+<use photo TP2/ex2.png>
+Package pdftex.def Info: photo TP2/ex2.png  used on input line 245.
+(pdftex.def)             Requested size: 284.52756pt x 144.46483pt.
+
+Overfull \hbox (0.631pt too wide) in paragraph at lines 252--253
+[]\T1/cmr/m/n/14.4 Créer un pro-gramme Python per-me-t-tant de lire un nom-bre en-tier X et d'afficher
+ []
+
+<photo TP2/ex3.png, id=56, 290.2845pt x 133.6995pt>
+File: photo TP2/ex3.png Graphic file (type png)
+<use photo TP2/ex3.png>
+Package pdftex.def Info: photo TP2/ex3.png  used on input line 255.
+(pdftex.def)             Requested size: 284.52756pt x 131.04907pt.
+[5 <./photo TP1/ex14.png> <./photo TP2/ex1.png> <./photo TP2/ex2.png>]
+Overfull \hbox (6.7958pt too wide) in paragraph at lines 262--263
+[]\T1/cmr/m/n/14.4 Créer un pro-gramme Python per-me-t-tant de lire l'âge d'une per-sonne et d'afficher
+ []
+
+<photo TP2/ex4.png, id=63, 227.04825pt x 109.6095pt>
+File: photo TP2/ex4.png Graphic file (type png)
+<use photo TP2/ex4.png>
+Package pdftex.def Info: photo TP2/ex4.png  used on input line 265.
+(pdftex.def)             Requested size: 284.52756pt x 137.36775pt.
+<photo TP2/ex5.png, id=64, 278.2395pt x 149.358pt>
+File: photo TP2/ex5.png Graphic file (type png)
+<use photo TP2/ex5.png>
+Package pdftex.def Info: photo TP2/ex5.png  used on input line 275.
+(pdftex.def)             Requested size: 284.52756pt x 152.74423pt.
+<photo TP2/ex6.png, id=65, 350.5095pt x 245.11575pt>
+File: photo TP2/ex6.png Graphic file (type png)
+<use photo TP2/ex6.png>
+Package pdftex.def Info: photo TP2/ex6.png  used on input line 285.
+(pdftex.def)             Requested size: 284.52756pt x 198.97652pt.
+[6 <./photo TP2/ex3.png> <./photo TP2/ex4.png> <./photo TP2/ex5.png>]
+<photo TP2/ex7.png, id=73, 286.671pt x 148.75575pt>
+File: photo TP2/ex7.png Graphic file (type png)
+<use photo TP2/ex7.png>
+Package pdftex.def Info: photo TP2/ex7.png  used on input line 295.
+(pdftex.def)             Requested size: 284.52756pt x 147.64996pt.
+<photo TP2/ex8.png, id=74, 277.035pt x 184.89075pt>
+File: photo TP2/ex8.png Graphic file (type png)
+<use photo TP2/ex8.png>
+Package pdftex.def Info: photo TP2/ex8.png  used on input line 305.
+(pdftex.def)             Requested size: 284.52756pt x 189.89226pt.
+ [7 <./photo TP2/ex6.png> <./photo TP2/ex7.png> <./photo TP2/ex8.png>]
+<photo TP2/ex9.png, id=82, 357.13425pt x 145.14224pt>
+File: photo TP2/ex9.png Graphic file (type png)
+<use photo TP2/ex9.png>
+Package pdftex.def Info: photo TP2/ex9.png  used on input line 315.
+(pdftex.def)             Requested size: 284.52756pt x 115.63556pt.
+<photo TP2/ex10.png, id=83, 272.217pt x 114.4275pt>
+File: photo TP2/ex10.png Graphic file (type png)
+<use photo TP2/ex10.png>
+Package pdftex.def Info: photo TP2/ex10.png  used on input line 325.
+(pdftex.def)             Requested size: 284.52756pt x 119.61464pt.
+<photo TP2/ex11.png, id=84, 483.60675pt x 109.00725pt>
+File: photo TP2/ex11.png Graphic file (type png)
+<use photo TP2/ex11.png>
+Package pdftex.def Info: photo TP2/ex11.png  used on input line 335.
+(pdftex.def)             Requested size: 284.52756pt x 64.13406pt.
+<photo TP2/ex12.png, id=85, 534.19576pt x 498.663pt>
+File: photo TP2/ex12.png Graphic file (type png)
+<use photo TP2/ex12.png>
+Package pdftex.def Info: photo TP2/ex12.png  used on input line 345.
+(pdftex.def)             Requested size: 284.52756pt x 265.59886pt.
+ [8 <./photo TP2/ex9.png> <./photo TP2/ex10.png> <./photo TP2/ex11.png>]
+<photo TP3/ex1.png, id=92, 331.2375pt x 151.767pt>
+File: photo TP3/ex1.png Graphic file (type png)
+<use photo TP3/ex1.png>
+Package pdftex.def Info: photo TP3/ex1.png  used on input line 360.
+(pdftex.def)             Requested size: 284.52756pt x 130.37117pt.
+<photo TP3/ex2.png, id=93, 197.538pt x 122.25674pt>
+File: photo TP3/ex2.png Graphic file (type png)
+<use photo TP3/ex2.png>
+Package pdftex.def Info: photo TP3/ex2.png  used on input line 370.
+(pdftex.def)             Requested size: 284.52756pt x 176.09993pt.
+ [9 <./photo TP2/ex12.png> <./photo TP3/ex1.png>]
+<photo TP3/ex3.png, id=101, 233.07076pt x 115.632pt>
+File: photo TP3/ex3.png Graphic file (type png)
+<use photo TP3/ex3.png>
+Package pdftex.def Info: photo TP3/ex3.png  used on input line 380.
+(pdftex.def)             Requested size: 284.52756pt x 141.16434pt.
+<photo TP3/ex4.png, id=102, 320.397pt x 212.59425pt>
+File: photo TP3/ex4.png Graphic file (type png)
+<use photo TP3/ex4.png>
+Package pdftex.def Info: photo TP3/ex4.png  used on input line 392.
+(pdftex.def)             Requested size: 284.52756pt x 188.80603pt.
+ [10 <./photo TP3/ex2.png> <./photo TP3/ex3.png> <./photo TP3/ex4.png>]
+<photo TP3/ex5.png, id=109, 230.0595pt x 58.41824pt>
+File: photo TP3/ex5.png Graphic file (type png)
+<use photo TP3/ex5.png>
+Package pdftex.def Info: photo TP3/ex5.png  used on input line 402.
+(pdftex.def)             Requested size: 284.52756pt x 72.2578pt.
+<photo TP3/ex6.png, id=110, 293.29575pt x 93.34875pt>
+File: photo TP3/ex6.png Graphic file (type png)
+<use photo TP3/ex6.png>
+Package pdftex.def Info: photo TP3/ex6.png  used on input line 412.
+(pdftex.def)             Requested size: 284.52756pt x 90.56097pt.
+<photo TP3/ex7.png, id=111, 296.307pt x 57.816pt>
+File: photo TP3/ex7.png Graphic file (type png)
+<use photo TP3/ex7.png>
+Package pdftex.def Info: photo TP3/ex7.png  used on input line 422.
+(pdftex.def)             Requested size: 284.52756pt x 55.52211pt.
+
+Overfull \hbox (1.44609pt too wide) in paragraph at lines 429--430
+[]\T1/cmr/m/n/14.4 Lire une chaîne et un car-ac-tère, puis compter et af-ficher le nom-bre d'occurrences
+ []
+
+<photo TP3/ex8.png, id=112, 260.172pt x 115.632pt>
+File: photo TP3/ex8.png Graphic file (type png)
+<use photo TP3/ex8.png>
+Package pdftex.def Info: photo TP3/ex8.png  used on input line 432.
+(pdftex.def)             Requested size: 284.52756pt x 126.46336pt.
+[11 <./photo TP3/ex5.png> <./photo TP3/ex6.png> <./photo TP3/ex7.png> <./photo TP3/ex8.png>]
+<photo TP3/ex9.png, id=121, 349.90726pt x 259.56975pt>
+File: photo TP3/ex9.png Graphic file (type png)
+<use photo TP3/ex9.png>
+Package pdftex.def Info: photo TP3/ex9.png  used on input line 444.
+(pdftex.def)             Requested size: 284.52756pt x 211.06624pt.
+<photo TP3/ex10.png, id=122, 509.5035pt x 161.403pt>
+File: photo TP3/ex10.png Graphic file (type png)
+<use photo TP3/ex10.png>
+Package pdftex.def Info: photo TP3/ex10.png  used on input line 456.
+(pdftex.def)             Requested size: 284.52756pt x 90.13385pt.
+<photo TP3/ex11.png, id=123, 606.46574pt x 310.15875pt>
+File: photo TP3/ex11.png Graphic file (type png)
+<use photo TP3/ex11.png>
+Package pdftex.def Info: photo TP3/ex11.png  used on input line 475.
+(pdftex.def)             Requested size: 284.52756pt x 145.51906pt.
+ [12 <./photo TP3/ex9.png> <./photo TP3/ex10.png>]
+<photo TP4/ex1.png, id=129, 386.04225pt x 439.6425pt>
+File: photo TP4/ex1.png Graphic file (type png)
+<use photo TP4/ex1.png>
+Package pdftex.def Info: photo TP4/ex1.png  used on input line 498.
+(pdftex.def)             Requested size: 284.52756pt x 324.03563pt.
+<photo TP4/ex2.png, id=130, 427.5975pt x 84.91725pt>
+File: photo TP4/ex2.png Graphic file (type png)
+<use photo TP4/ex2.png>
+Package pdftex.def Info: photo TP4/ex2.png  used on input line 508.
+(pdftex.def)             Requested size: 284.52756pt x 56.50424pt.
+ [13 <./photo TP3/ex11.png> <./photo TP4/ex1.png>]
+Overfull \hbox (7.41753pt too wide) in paragraph at lines 515--516
+\T1/cmr/m/n/14.4 suites de car-ac-tères iden-tiques par le car-ac-tère suivi de son nom-bre d'apparitions. 
+ []
+
+<photo TP4/ex3.png, id=137, 299.31825pt x 190.91325pt>
+File: photo TP4/ex3.png Graphic file (type png)
+<use photo TP4/ex3.png>
+Package pdftex.def Info: photo TP4/ex3.png  used on input line 524.
+(pdftex.def)             Requested size: 284.52756pt x 181.48016pt.
+<photo TP4/ex5.png, id=138, 726.3135pt x 344.487pt>
+File: photo TP4/ex5.png Graphic file (type png)
+<use photo TP4/ex5.png>
+Package pdftex.def Info: photo TP4/ex5.png  used on input line 538.
+(pdftex.def)             Requested size: 284.52756pt x 134.95387pt.
+[14 <./photo TP4/ex2.png> <./photo TP4/ex3.png> <./photo TP4/ex5.png>] (./tous les tp.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 2876 strings out of 466968
+ 45342 string characters out of 5407725
+ 468257 words of memory out of 5000000
+ 32350 multiletter control sequences out of 15000+600000
+ 635256 words of font info for 53 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 57i,5n,65p,326b,335s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1440.pfb>
+Output written on "tous les tp.pdf" (14 pages, 618974 bytes).
+PDF statistics:
+ 204 PDF objects out of 1000 (max. 8388607)
+ 78 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 206 words of extra memory for PDF output out of 10000 (max. 10000000)
+

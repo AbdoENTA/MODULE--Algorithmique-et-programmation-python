@@ -1,0 +1,18 @@
+print("calculator des notes du Bacaloriat")
+Br=int(input("Taper ici quelle branche avec le numero convenable ;\nSMA'1' SMB'2' SPC'3' SH'4' SE'5'"))
+nreg=float(input("Taper la note d'examan regional"))
+ccs1=float(input("Taper la note du controle continu semestre 1"))
+ccs2=float(input("Taper la note du controle continu semestre 2"))
+print("Taper les notes d'examan national")
+if Br==1 or Br==2 :
+    math=float(input("Mathematique:"))
+    pc=float(input("Physique Chimie:"))
+    svt=float(input("SVT:"))
+    ang=float(input("Anglai:"))
+    Philo=float(input("Philosophie:"))
+if Br==3 :
+    math=float(input("Mathematique:"))
+    pc=float(input("Physique Chimie:"))
+    svt=float(input("SVT:"))
+    ang=float(input("Anglai:"))
+    Philo=float(input("Philosophie:"))
