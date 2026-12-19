@@ -19,5 +19,21 @@
         }
     ],
 
-    "latex-workshop.latex.recipe.default": "first"
+    "latex-workshop.latex.recipe.default": "first",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\My Rapport\\test\\test.aux": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\My Rapport\\test\\test.log": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\My Rapport\\test\\test.gz": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\My Rapport\\test\\test.out": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\Rapport\\page_de_garde.aux": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\Rapport\\page_de_garde.log": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\Rapport\\page_de_garde.gz": true,
+        "**/c:\\Users\\ABDO\\Desktop\\MODULE  Algorithmique et programmation python\\Rapport\\page_de_garde.out": true
+    }
 }

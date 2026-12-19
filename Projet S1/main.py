@@ -60,7 +60,7 @@ def main():
             case "6":
                 display_top_author()
             case "0":
-                print("By ؛)")
+                print("Bye ؛)")
                 break
             case _:
                 print("Choix invalide, saisir un nombre entre 0 et 6.")

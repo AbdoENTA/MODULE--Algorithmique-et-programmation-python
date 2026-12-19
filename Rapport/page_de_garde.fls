@@ -1,0 +1,8 @@
+PWD d:/ENTA/Cours/M115/Rapport
+INPUT c:/texlive/2026/texmf.cnf
+INPUT c:/texlive/2026/texmf-dist/web2c/texmf.cnf
+INPUT c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
+INPUT d:/ENTA/Cours/M115/Rapport/page_de_garde.tex
+OUTPUT page_de_garde.log
+INPUT c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm

@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/d:\\ENTA\\Cours\\M115\\Rapport\\main.aux": true,
+        "**/d:\\ENTA\\Cours\\M115\\Rapport\\main.log": true,
+        "**/d:\\ENTA\\Cours\\M115\\Rapport\\main.gz": true,
+        "**/d:\\ENTA\\Cours\\M115\\Rapport\\main.out": true
+    }
+}

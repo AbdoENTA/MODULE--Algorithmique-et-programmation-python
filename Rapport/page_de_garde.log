@@ -1,0 +1,571 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.11.3)  2 DEC 2026 21:37
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**d:/ENTA/Cours/M115/Rapport/page_de_garde.tex
+(d:/ENTA/Cours/M115/Rapport/page_de_garde.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-09-09>
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:2: LaTeX Error: Environment titlepage undefined.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.2 \begin{titlepage}
+                      % permet de créer une page de garde
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:4: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.4 \begin{center}
+                  
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 4--4
+[] 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:7: Undefined control sequence.
+l.7 \includegraphics
+                    [width=9cm]{images/logo_ENTAL.png}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no [ in font nullfont!
+Missing character: There is no w in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no = in font nullfont!
+Missing character: There is no 9 in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no ] in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no / in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no o in font nullfont!
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:7: Missing $ inserted.
+<inserted text> 
+                $
+l.7 \includegraphics[width=9cm]{images/logo_
+                                            ENTAL.png}
+I've inserted a begin-math/end-math symbol since I think
+you left one out. Proceed, with fingers crossed.
+
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 7.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 7.
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:7: Extra }, or forgotten $.
+l.7 ...egraphics[width=9cm]{images/logo_ENTAL.png}
+                                                  
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:8: Missing $ inserted.
+<inserted text> 
+                $
+l.8 
+    
+I've inserted a begin-math/end-math symbol since I think
+you left one out. Proceed, with fingers crossed.
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:8: Missing } inserted.
+<inserted text> 
+                }
+l.8 
+    
+I've inserted something that you may have forgotten.
+(See the <inserted text> above.)
+With luck, this will get me unwedged. But if you
+really didn't forget anything, try typing `2' now; then
+my insertion and my current dilemma will both disappear.
+
+
+Overfull \hbox (56.35863pt too wide) in paragraph at lines 7--8
+ []\OML/cmm/m/it/10 NTAL:png[]$ 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:10: Undefined control sequence.
+l.10 \textcolor
+               {blue} {\rule{0.9\textwidth}{0.5pt}}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no b in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no e in font nullfont!
+
+Overfull \hbox (7372.74998pt too wide) in paragraph at lines 10--11
+ [] 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:14: Undefined control sequence.
+l.14 {\Large
+             \textbf{École Nationale de
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (26.8818pt too wide) in paragraph at lines 15--16
+ [][]\OT1/cmr/bx/n/10 Ecole 
+ []
+
+
+Overfull \hbox (18.4235pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 Na- 
+ []
+
+
+Overfull \hbox (33.86092pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 tionale 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 de 
+ []
+
+
+Overfull \hbox (27.32625pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 Tech- 
+ []
+
+
+Overfull \hbox (24.91653pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 nolo- 
+ []
+
+
+Overfull \hbox (14.21521pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 gie 
+ []
+
+
+Overfull \hbox (41.75671pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 Avanc^^See 
+ []
+
+
+Overfull \hbox (11.65967pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 de 
+ []
+
+
+Overfull \hbox (47.64554pt too wide) in paragraph at lines 15--16
+ \OT1/cmr/bx/n/10 La^ayoune 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:19: Undefined control sequence.
+l.19 {\large
+             Filière : Deux Années Préparatoires au Cycle Ingénieur}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no F in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no i in font nullfont!
+LaTeX Font Info:    Trying to load font information for +cmr on input line 19.
+LaTeX Font Info:    No file cmr.fd. on input line 19.
+
+LaTeX Font Warning: Font shape `/cmr/m/n' undefined
+(Font)              using `/cmr/m/n' instead on input line 19.
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:19: Corrupted NFSS tables.
+wrong@fontshape ...message {Corrupted NFSS tables}
+                                                  error@fontshape else let f...
+l.19 {\large Filiè
+                   re : Deux Années Préparatoires au Cycle Ingénieur}
+This error message was generated by an \errmessage
+command, so I can't give any explicit help.
+Pretend that you're Hercule Poirot: Examine all clues,
+and deduce the truth by order and method.
+
+
+LaTeX Font Warning: Font shape `/cmr/m/n' undefined
+(Font)              using `OT1/cmr/m/n' instead on input line 19.
+
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no : in font nullfont!
+Missing character: There is no D in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no x in font nullfont!
+Missing character: There is no A in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no p in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no C in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no I in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no r in font nullfont!
+
+Overfull \hbox (9.44446pt too wide) in paragraph at lines 19--20
+ []\/cmr/m/n/10 ^^Re 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 19--20
+ \/cmr/m/n/10 ^^Se 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 19--20
+ \/cmr/m/n/10 ^^Se 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 19--20
+ \/cmr/m/n/10 ^^Se 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:23: Undefined control sequence.
+l.23 {\Huge
+            \textbf{Travaux Pratiques et Projet}}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (40.52753pt too wide) in paragraph at lines 23--24
+ []\OT1/cmr/bx/n/10 Travaux 
+ []
+
+
+Overfull \hbox (22.0207pt too wide) in paragraph at lines 23--24
+ \OT1/cmr/bx/n/10 Pra- 
+ []
+
+
+Overfull \hbox (29.93178pt too wide) in paragraph at lines 23--24
+ \OT1/cmr/bx/n/10 tiques 
+ []
+
+
+Overfull \hbox (9.74301pt too wide) in paragraph at lines 23--24
+ \OT1/cmr/bx/n/10 et 
+ []
+
+
+Overfull \hbox (22.18045pt too wide) in paragraph at lines 23--24
+ \OT1/cmr/bx/n/10 Pro- 
+ []
+
+
+Overfull \hbox (13.25688pt too wide) in paragraph at lines 23--24
+ \OT1/cmr/bx/n/10 jet 
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:27: Undefined control sequence.
+l.27 {\Large
+            
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no M in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no : in font nullfont!
+
+Overfull \hbox (15.72214pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 Al- 
+ []
+
+
+Overfull \hbox (15.33325pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 go- 
+ []
+
+
+Overfull \hbox (22.6249pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 rith- 
+ []
+
+
+Overfull \hbox (30.50679pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 mique 
+ []
+
+
+Overfull \hbox (9.74301pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 et 
+ []
+
+
+Overfull \hbox (22.18045pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 Pro- 
+ []
+
+
+Overfull \hbox (29.49289pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 gram- 
+ []
+
+
+Overfull \hbox (19.00682pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 ma- 
+ []
+
+
+Overfull \hbox (19.80545pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 tion 
+ []
+
+
+Overfull \hbox (36.93036pt too wide) in paragraph at lines 28--30
+ \OT1/cmr/bx/n/10 Python 
+ []
+
+
+Overfull \hbox (35.68173pt too wide) in paragraph at lines 35--37
+\OT1/cmr/bx/n/10 R^^Sealis^^Se 
+ []
+
+
+Overfull \hbox (16.71518pt too wide) in paragraph at lines 35--37
+\OT1/cmr/bx/n/10 par 
+ []
+
+
+Overfull \hbox (3.19443pt too wide) in paragraph at lines 35--37
+\OT1/cmr/bx/n/10 : 
+ []
+
+Missing character: There is no N in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no ' in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no 1 in font nullfont!
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 38--40
+\/cmr/m/n/10 ^^Se 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 38--40
+\/cmr/m/n/10 ^^Se 
+ []
+
+Missing character: There is no N in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no ' in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no 2 in font nullfont!
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 40--42
+\/cmr/m/n/10 ^^Se 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 40--42
+\/cmr/m/n/10 ^^Se 
+ []
+
+Missing character: There is no N in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no ' in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no 3 in font nullfont!
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 42--43
+\/cmr/m/n/10 ^^Se 
+ []
+
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 42--43
+\/cmr/m/n/10 ^^Se  
+ []
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:49: Undefined control sequence.
+l.49 {\large
+             Année universitaire : 2026--2027}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+Missing character: There is no A in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no v in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no : in font nullfont!
+Missing character: There is no 2 in font nullfont!
+Missing character: There is no 0 in font nullfont!
+Missing character: There is no 2 in font nullfont!
+Missing character: There is no 6 in font nullfont!
+Missing character: There is no - in font nullfont!
+Missing character: There is no - in font nullfont!
+Missing character: There is no 2 in font nullfont!
+Missing character: There is no 0 in font nullfont!
+Missing character: There is no 2 in font nullfont!
+Missing character: There is no 7 in font nullfont!
+
+Overfull \hbox (4.44444pt too wide) in paragraph at lines 49--50
+ []\/cmr/m/n/10 ^^Se 
+ []
+
+
+d:/ENTA/Cours/M115/Rapport/page_de_garde.tex:53: LaTeX Error: \begin{document} ended by \end{titlepage}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.53 \end{titlepage}
+                    
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+)
+! Emergency stop.
+<*> d:/ENTA/Cours/M115/Rapport/page_de_garde.tex
+                                                
+*** (job aborted, no legal \end found)
+
+ 
+Here is how much of TeX's memory you used:
+ 45 strings out of 466967
+ 897 string characters out of 5407704
+ 440371 words of memory out of 5000000
+ 29608 multiletter control sequences out of 15000+600000
+ 628797 words of font info for 41 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 23i,2n,32p,147b,198s stack positions out of 10000i,1000n,20000p,200000b,200000s
+!  ==> Fatal error occurred, no output PDF file produced!
