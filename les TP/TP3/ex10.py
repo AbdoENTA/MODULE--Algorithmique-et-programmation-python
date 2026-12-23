@@ -1,4 +1,4 @@
-for i in range(1, 99999999999999999999999999):
+for i in range(1, 1000):
     s=0
     a=str(i)
     for j in a:
@@ -7,5 +7,5 @@ for i in range(1, 99999999999999999999999999):
            m*=k
         s+=m
     if int(a)==s:
-        print(f"le nombre est egale la somme des factorielles de ses chiffres{a}")
+        print(f"le nombre est egale la somme des factorielles de ses chiffres : {a}")
     

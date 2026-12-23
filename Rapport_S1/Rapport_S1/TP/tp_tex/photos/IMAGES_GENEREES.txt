@@ -1,0 +1,19 @@
+Ces captures d'execution ont ete GENEREES (code execute puis rendu en image), pas prises dans ton terminal.
+Si tu preferes de vraies captures : remplace le fichier par la tienne, avec le MEME nom, puis recompile.
+
+photo_tp1_aff/exa7.png
+photo_tp5_aff/Les_dictionnaires_(Dictionaries)/exa1.png
+photo_tp5_aff/Les_dictionnaires_(Dictionaries)/exa2.png
+photo_tp5_aff/Les_dictionnaires_(Dictionaries)/exa3.png
+photo_tp5_aff/Les_dictionnaires_(Dictionaries)/exa4.png
+photo_tp5_aff/Les_ensembles(sets)/exa1.png
+photo_tp5_aff/Les_ensembles(sets)/exa2.png
+photo_tp5_aff/Les_ensembles(sets)/exa3.png
+photo_tp5_aff/Les_listes/exa1.png
+photo_tp5_aff/Les_listes/exa2.png
+photo_tp5_aff/Les_listes/exa3.png
+photo_tp5_aff/Les_listes/exa4.png
+photo_tp5_aff/Les_tuples/exa1.png
+photo_tp5_aff/Les_tuples/exa2.png
+photo_tp5_aff/Les_tuples/exa3.png
+photo_tp5_aff/strings/exa.png

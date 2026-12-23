@@ -1,0 +1,65 @@
+\documentclass[11pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
+\graphicspath{{tp_tex/}}
+
+\definecolor{bleu}{RGB}{0,51,102}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{bleu}}
+  {\chaptertitlename\ \thechapter}{10pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{20pt}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{bleu}}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
+
+\setlist[itemize]{leftmargin=*,itemsep=4pt,topsep=6pt}
+\setlist[enumerate]{leftmargin=*,itemsep=4pt,topsep=6pt}
+\renewcommand{\baselinestretch}{1.15}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Algorithmique et Programmation Python}
+\fancyhead[R]{\small ENTA Laâyoune}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setcounter{tocdepth}{2}
+
+\begin{document}
+
+\tableofcontents
+\newpage
+
+% Bach \Large dial les exercices ma tkbberch lktba
+\let\Large\large
+
+\chapter{TP1 : Les bases de la programmation en Python}
+\input{tp_tex/tp1}
+
+\chapter{TP2 : Les structures conditionnelles}
+\input{tp_tex/tp2}
+
+\chapter{TP3 : Les boucles}
+\input{tp_tex/tp3}
+
+\chapter{TP4 : Les boucles imbriquées}
+\input{tp_tex/tp4}
+
+\chapter{TP5 : Les structures de données}
+\input{tp_tex/tp5}
+
+\end{document}

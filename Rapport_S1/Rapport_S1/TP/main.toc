@@ -1,0 +1,67 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{\numberline {1}TP1 : Les bases de la programmation en Python}{3}{chapter.1}%
+\contentsline {section}{Exercice 1 : Affichage}{3}{section*.2}%
+\contentsline {section}{Exercice 2 : Variable}{3}{section*.3}%
+\contentsline {section}{Exercice 3 : Affectation}{3}{section*.4}%
+\contentsline {section}{Exercice 4 : Lecture d’un entier}{4}{section*.5}%
+\contentsline {section}{Exercice 5 : Lecture d’une chaîne de caractères}{4}{section*.6}%
+\contentsline {section}{Exercice 6 : Informations personnelles}{4}{section*.7}%
+\contentsline {section}{Exercice 7 : Permutation de deux variables}{5}{section*.8}%
+\contentsline {section}{Exercice 8 : Opérations arithmétiques}{5}{section*.9}%
+\contentsline {section}{Exercice 9 : Conversion de distance}{6}{section*.10}%
+\contentsline {section}{Exercice 10 : Conversion de température}{6}{section*.11}%
+\contentsline {section}{Exercice 11 : Rectangle}{6}{section*.12}%
+\contentsline {section}{Exercice 12 : Calcul d’une moyenne}{7}{section*.13}%
+\contentsline {section}{Exercice 13 : Calcul du prix à payer}{7}{section*.14}%
+\contentsline {section}{Exercice 14 : Conversion de monnaie}{8}{section*.15}%
+\contentsline {chapter}{\numberline {2}TP2 : Les structures conditionnelles}{9}{chapter.2}%
+\contentsline {section}{Exercice 1 : Carré ou rectangle}{9}{section*.16}%
+\contentsline {section}{Exercice 2 : Pair ou impair}{9}{section*.17}%
+\contentsline {section}{Exercice 3 : Valeur absolue}{10}{section*.18}%
+\contentsline {section}{Exercice 4 : Majorité}{10}{section*.19}%
+\contentsline {section}{Exercice 5 : Vérification d’une note}{10}{section*.20}%
+\contentsline {section}{Exercice 6 : Divisibilité}{11}{section*.21}%
+\contentsline {section}{Exercice 7 : Personne la plus âgée}{11}{section*.22}%
+\contentsline {section}{Exercice 8 : Maximum de quatre entiers}{12}{section*.23}%
+\contentsline {section}{Exercice 9 : Type de caractère}{13}{section*.24}%
+\contentsline {section}{Exercice 10 : Voyelle ou consonne}{13}{section*.25}%
+\contentsline {section}{Exercice 11 : Jour de la semaine}{13}{section*.26}%
+\contentsline {section}{Exercice 12 : Équation du second degré}{14}{section*.27}%
+\contentsline {chapter}{\numberline {3}TP3 : Les boucles}{15}{chapter.3}%
+\contentsline {section}{Exercice 1 : Somme d’une série}{15}{section*.28}%
+\contentsline {section}{Exercice 2 : Puissance par multiplications successives}{15}{section*.29}%
+\contentsline {section}{Exercice 3 : Nombre de chiffres}{16}{section*.30}%
+\contentsline {section}{Exercice 4 : Nombre parfait}{16}{section*.31}%
+\contentsline {section}{Exercice 5 : Table de multiplication}{17}{section*.32}%
+\contentsline {section}{Exercice 6 : Inverser une chaîne}{17}{section*.33}%
+\contentsline {section}{Exercice 7 : Conversion en majuscules}{17}{section*.34}%
+\contentsline {section}{Exercice 8 : Fréquence d’un caractère}{18}{section*.35}%
+\contentsline {section}{Exercice 9 : Palindrome}{18}{section*.36}%
+\contentsline {section}{Exercice 10 : Nombre fort}{19}{section*.37}%
+\contentsline {section}{Exercice 11 : Triangle d’astérisques}{19}{section*.38}%
+\contentsline {chapter}{\numberline {4}TP4 : Les boucles imbriquées}{21}{chapter.4}%
+\contentsline {section}{Exercice 1 : Nombres parfaits}{21}{section*.39}%
+\contentsline {section}{Exercice 2 : Table de multiplication}{21}{section*.40}%
+\contentsline {section}{Exercice 3 : Compression de caractères}{22}{section*.41}%
+\contentsline {section}{Exercice 5 : Nombres d’Armstrong}{22}{section*.42}%
+\contentsline {chapter}{\numberline {5}TP5 : Les structures de données}{24}{chapter.5}%
+\contentsline {section}{TP 1 : Les listes (Lists)}{24}{section*.43}%
+\contentsline {subsection}{Exercice 1 : Gestion des températures}{24}{section*.44}%
+\contentsline {subsection}{Exercice 2 : Gestion des mesures cardiaques}{25}{section*.45}%
+\contentsline {subsection}{Exercice 3 : Gestion des équipements biomédicaux}{26}{section*.46}%
+\contentsline {subsection}{Exercice 4 : Analyse de plusieurs mesures}{27}{section*.47}%
+\contentsline {section}{TP 2 : Les tuples (Tuples)}{28}{section*.48}%
+\contentsline {subsection}{Exercice 1 : Informations d'un patient}{28}{section*.49}%
+\contentsline {subsection}{Exercice 2 : Décomposition des données}{29}{section*.50}%
+\contentsline {subsection}{Exercice 3 : Comparaison des mesures}{29}{section*.51}%
+\contentsline {section}{TP 3 : Les ensembles (Sets)}{30}{section*.52}%
+\contentsline {subsection}{Exercice 1 : Patients suivis par deux services}{30}{section*.53}%
+\contentsline {subsection}{Exercice 2 : Détection des identifiants en double}{31}{section*.54}%
+\contentsline {subsection}{Exercice 3 : Comparaison des compétences techniques}{31}{section*.55}%
+\contentsline {section}{TP 4 : Les dictionnaires (Dictionaries)}{32}{section*.56}%
+\contentsline {subsection}{Exercice 1 : Fiche d'un patient}{32}{section*.57}%
+\contentsline {subsection}{Exercice 2 : Gestion des équipements biomédicaux}{33}{section*.58}%
+\contentsline {subsection}{Exercice 3 : Suivi des constantes vitales}{34}{section*.59}%
+\contentsline {subsection}{Exercice 4 : Gestion de plusieurs patients}{35}{section*.60}%
+\contentsline {section}{TP 5 : Les chaînes de caractères (Strings)}{36}{section*.61}%
+\contentsline {subsection}{Exercice 1 : Nettoyage des données}{36}{section*.62}%

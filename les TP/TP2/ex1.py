@@ -1,4 +1,4 @@
-print("crré ou rectangle?")
+print("carré ou rectangle?")
 a=float(input("saisir la valeur de la largeur l="))
 b=float(input("saisir la valeur de la longeur L="))
 if a>0 and b>0 :
