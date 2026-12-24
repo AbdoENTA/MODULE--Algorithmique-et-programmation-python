@@ -18,7 +18,7 @@
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,linktoc=all]{hyperref}
 \usepackage{setspace}
 
 \geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
@@ -54,7 +54,12 @@
 \input{remerciement}
 \input{resum}
 
-{\setstretch{1.01}\tableofcontents\clearpage}
+% Utiliser latexmk -pdf main_ff.tex ou trois passes de pdfLaTeX à partir de zéro.
+\begingroup
+  \setstretch{0.95}
+  \tableofcontents
+  \clearpage
+\endgroup
 
 
 \input{introduction}

@@ -1,0 +1,80 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Remerciements}{1}{chapter*.1}%
+\contentsline {chapter}{Résumé}{2}{chapter*.2}%
+\contentsline {chapter}{Introduction générale}{5}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}TP1 : Les bases de la programmation en Python}{6}{chapter.1}%
+\contentsline {section}{Exercice 1 : Affichage}{6}{section*.5}%
+\contentsline {section}{Exercice 2 : Variable}{6}{section*.6}%
+\contentsline {section}{Exercice 3 : Affectation}{6}{section*.7}%
+\contentsline {section}{Exercice 4 : Lecture d’un entier}{7}{section*.8}%
+\contentsline {section}{Exercice 5 : Lecture d’une chaîne de caractères}{7}{section*.9}%
+\contentsline {section}{Exercice 6 : Informations personnelles}{7}{section*.10}%
+\contentsline {section}{Exercice 7 : Permutation de deux variables}{8}{section*.11}%
+\contentsline {section}{Exercice 8 : Opérations arithmétiques}{8}{section*.12}%
+\contentsline {section}{Exercice 9 : Conversion de distance}{9}{section*.13}%
+\contentsline {section}{Exercice 10 : Conversion de température}{9}{section*.14}%
+\contentsline {section}{Exercice 11 : Rectangle}{10}{section*.15}%
+\contentsline {section}{Exercice 12 : Calcul d’une moyenne}{10}{section*.16}%
+\contentsline {section}{Exercice 13 : Calcul du prix à payer}{10}{section*.17}%
+\contentsline {section}{Exercice 14 : Conversion de monnaie}{11}{section*.18}%
+\contentsline {chapter}{\numberline {2}TP2 : Les structures conditionnelles}{12}{chapter.2}%
+\contentsline {section}{Exercice 1 : Carré ou rectangle}{12}{section*.19}%
+\contentsline {section}{Exercice 2 : Pair ou impair}{12}{section*.20}%
+\contentsline {section}{Exercice 3 : Valeur absolue}{13}{section*.21}%
+\contentsline {section}{Exercice 4 : Majorité}{13}{section*.22}%
+\contentsline {section}{Exercice 5 : Vérification d’une note}{13}{section*.23}%
+\contentsline {section}{Exercice 6 : Divisibilité}{14}{section*.24}%
+\contentsline {section}{Exercice 7 : Personne la plus âgée}{14}{section*.25}%
+\contentsline {section}{Exercice 8 : Maximum de quatre entiers}{15}{section*.26}%
+\contentsline {section}{Exercice 9 : Type de caractère}{16}{section*.27}%
+\contentsline {section}{Exercice 10 : Voyelle ou consonne}{16}{section*.28}%
+\contentsline {section}{Exercice 11 : Jour de la semaine}{16}{section*.29}%
+\contentsline {section}{Exercice 12 : Équation du second degré}{17}{section*.30}%
+\contentsline {chapter}{\numberline {3}TP3 : Les boucles}{18}{chapter.3}%
+\contentsline {section}{Exercice 1 : Somme d’une série}{18}{section*.31}%
+\contentsline {section}{Exercice 2 : Puissance par multiplications successives}{18}{section*.32}%
+\contentsline {section}{Exercice 3 : Nombre de chiffres}{19}{section*.33}%
+\contentsline {section}{Exercice 4 : Nombre parfait}{19}{section*.34}%
+\contentsline {section}{Exercice 5 : Table de multiplication}{20}{section*.35}%
+\contentsline {section}{Exercice 6 : Inverser une chaîne}{20}{section*.36}%
+\contentsline {section}{Exercice 7 : Conversion en majuscules}{21}{section*.37}%
+\contentsline {section}{Exercice 8 : Fréquence d’un caractère}{21}{section*.38}%
+\contentsline {section}{Exercice 9 : Palindrome}{21}{section*.39}%
+\contentsline {section}{Exercice 10 : Nombre fort}{22}{section*.40}%
+\contentsline {section}{Exercice 11 : Triangle d’astérisques}{22}{section*.41}%
+\newpage 
+\contentsline {chapter}{\numberline {4}TP4 : Les boucles imbriquées}{24}{chapter.4}%
+\contentsline {section}{Exercice 1 : Nombres parfaits}{24}{section*.42}%
+\contentsline {section}{Exercice 2 : Table de multiplication}{24}{section*.43}%
+\contentsline {section}{Exercice 3 : Compression de caractères}{25}{section*.44}%
+\contentsline {section}{Exercice 5 : Nombres d’Armstrong}{25}{section*.45}%
+\contentsline {chapter}{\numberline {5}TP5 : Les structures de données}{27}{chapter.5}%
+\contentsline {section}{TP 1 : Les listes (Lists)}{27}{section*.46}%
+\contentsline {subsection}{Exercice 1 : Gestion des températures}{27}{section*.47}%
+\contentsline {subsection}{Exercice 2 : Gestion des mesures cardiaques}{28}{section*.48}%
+\contentsline {subsection}{Exercice 3 : Gestion des équipements biomédicaux}{29}{section*.49}%
+\contentsline {subsection}{Exercice 4 : Analyse de plusieurs mesures}{30}{section*.50}%
+\contentsline {section}{TP 2 : Les tuples (Tuples)}{31}{section*.51}%
+\contentsline {subsection}{Exercice 1 : Informations d'un patient}{31}{section*.52}%
+\contentsline {subsection}{Exercice 2 : Décomposition des données}{32}{section*.53}%
+\contentsline {subsection}{Exercice 3 : Comparaison des mesures}{32}{section*.54}%
+\contentsline {section}{TP 3 : Les ensembles (Sets)}{33}{section*.55}%
+\contentsline {subsection}{Exercice 1 : Patients suivis par deux services}{33}{section*.56}%
+\contentsline {subsection}{Exercice 2 : Détection des identifiants en double}{34}{section*.57}%
+\contentsline {subsection}{Exercice 3 : Comparaison des compétences techniques}{34}{section*.58}%
+\contentsline {section}{TP 4 : Les dictionnaires (Dictionaries)}{35}{section*.59}%
+\contentsline {subsection}{Exercice 1 : Fiche d'un patient}{35}{section*.60}%
+\contentsline {subsection}{Exercice 2 : Gestion des équipements biomédicaux}{36}{section*.61}%
+\contentsline {subsection}{Exercice 3 : Suivi des constantes vitales}{37}{section*.62}%
+\contentsline {subsection}{Exercice 4 : Gestion de plusieurs patients}{38}{section*.63}%
+\contentsline {section}{TP 5 : Les chaînes de caractères (Strings)}{39}{section*.64}%
+\contentsline {subsection}{Exercice 1 : Nettoyage des données}{39}{section*.65}%
+\contentsline {chapter}{\numberline {6}Projet du groupe 07 -- Gestion de véhicules de location}{40}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Organisation du programme et menu principal}{40}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Données du parc}{41}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Ajout, suppression et modification}{42}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Recherche, affichage et statistiques}{43}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Saisie et contrôle d’une nouvelle fiche}{44}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Opérations sur les véhicules enregistrés}{45}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Disponibilité, catégorie dominante et sauvegarde}{46}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Tests et bilan du projet}{47}{section.6.8}%
