@@ -1,0 +1,151 @@
+\begingroup
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.26}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\rubrique}[1]{\par\medskip{\large\bfseries #1\par}\smallskip}
+\newcommand{\capture}[2]{%
+  \par\medskip
+  \begin{minipage}{\linewidth}
+    \centering
+    \includegraphics[width=\linewidth,keepaspectratio]{photo_projet_s1/#1.jpeg}\par
+    \smallskip\refstepcounter{figure}%
+    {\small\textbf{Figure \thefigure}\enspace\textemdash\enspace\itshape #2\par}
+  \end{minipage}\par}
+\input{Projet/donnees}
+
+\chapter[Projet du groupe 07 -- Gestion de véhicules de location]{Gestion de véhicules de location}
+{\large\emph{Vehicle Rental Management System}\par}
+\medskip
+\textbf{Groupe 07}\par\smallskip ABDERRAHMANE HMID (admin), SAAD BRAIH et ABDERRAHMANE ELYAZIDI.\par
+
+\section{Organisation du programme et menu principal}
+Une agence de location doit pouvoir vérifier la disponibilité d’un véhicule, retrouver son tarif et mettre sa fiche à jour. Deux voitures du même modèle peuvent avoir des états différents. L’immatriculation permet de les distinguer.
+
+\rubrique{Les quatre modules Python}
+\begin{tabularx}{\linewidth}{@{}lL@{}}
+\toprule
+\textbf{Fichier} & \textbf{Rôle dans l’application}\\
+\midrule
+\texttt{data.py} & Contient la liste des véhicules et la fonction de sauvegarde.\\
+\texttt{management.py} & Ajoute ou supprime une fiche et modifie la disponibilité.\\
+\texttt{display.py} & Recherche une fiche, affiche le parc et calcule les statistiques.\\
+\texttt{main.py} & Affiche le menu, contrôle les saisies et appelle les fonctions.\\
+\bottomrule
+\end{tabularx}
+\par\bigskip
+La fonction \texttt{display\_menu()} propose sept opérations. Le choix 0 enregistre les modifications et ferme le programme.
+\capture{main_1}{\texttt{main.py} (1/4). Importation des modules et affichage du menu.}
+
+\clearpage
+\section{Données du parc}
+Dans \texttt{data.py}, la liste \texttt{vehicles} contient un dictionnaire par véhicule. Les six clés correspondent à l’immatriculation, à la marque, au modèle, à la catégorie, au tarif journalier et à la disponibilité.
+\capture{data}{\texttt{data.py}. Fonction de sauvegarde et liste initiale des dix véhicules.}
+
+\rubrique{Parc initial}
+Les tarifs sont exprimés en dirhams par jour. La colonne «~Disponible~» indique si le véhicule peut être loué immédiatement.\par\medskip
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllrc@{}}
+\toprule
+\textbf{Immatriculation} & \textbf{Marque} & \textbf{Modèle} & \textbf{Catégorie} & \textbf{MAD/jour} & \textbf{Disponible}\\
+\midrule
+\ParcTest
+\bottomrule
+\end{tabular*}\par}
+\medskip
+\textbf{Sept véhicules sur dix sont disponibles.} La Clio, la Golf et la BMW Série~3 restent dans le parc et participent au calcul des statistiques même si elles sont indisponibles.
+
+\clearpage
+\section{Ajout, suppression et modification}
+Les trois fonctions de \texttt{management.py} parcourent la même liste. Chacune utilise le champ \texttt{registration} pour identifier le véhicule concerné.
+\capture{management}{\texttt{management.py}. Contrôle des doublons, suppression et mise à jour d’une fiche.}
+\rubrique{Ajout et suppression}
+La fonction \texttt{add\_vehicle()} compare la nouvelle immatriculation à celles du parc. Si elle trouve un doublon, elle affiche un message et quitte la fonction. Sinon, elle ajoute la fiche à la fin de la liste avec \texttt{append()}. Pour supprimer une fiche, \texttt{delete\_vehicle()} la retrouve puis la retire avec \texttt{remove()}.
+
+\rubrique{Changement de disponibilité}
+La fonction \texttt{update\_vehicle\_availability()} compare l’état demandé à l’état enregistré. Si les deux valeurs sont différentes, elle modifie uniquement le champ \texttt{available}. Si elles sont identiques, elle signale qu’aucune modification n’a eu lieu.
+
+\clearpage
+\section{Recherche, affichage et statistiques}
+Dans \texttt{display.py}, la recherche affiche la fiche complète du véhicule. L’affichage général présente uniquement la marque, le modèle et la disponibilité de chaque véhicule.
+\capture{display}{\texttt{display.py}. Recherche par immatriculation, affichage du parc et calcul des statistiques.}
+\rubrique{Tarif journalier maximal}
+La fonction \texttt{display\_highest\_rate\_vehicle()} prend le premier véhicule comme référence. À chaque tarif supérieur, elle remplace la référence. Sur les dix fiches initiales, la \textbf{BMW Série~3} arrive en tête à \textbf{1\,300~MAD par jour}, devant la Mercedes Classe~C à 1\,200~MAD.
+
+\rubrique{Catégorie dominante}
+La fonction \texttt{display\_top\_category()} compte les véhicules par catégorie dans un dictionnaire. La catégorie \textbf{ECO} arrive en tête avec \textbf{4 véhicules} sur 10. Les trois autres catégories comptent deux véhicules chacune.
+
+\clearpage
+\section{Saisie et contrôle d’une nouvelle fiche}
+La fonction \texttt{main()} affiche le menu dans une boucle \texttt{while}. L’instruction \texttt{match} permet d’exécuter le bloc \texttt{case} associé au choix de l’utilisateur. Le choix 1 lance la saisie d’un véhicule.
+\capture{main_2}{\texttt{main.py} (2/4). Lecture des six champs et vérification des valeurs avant l’ajout.}
+\rubrique{Contrôle des saisies}
+Le programme retire les espaces au début et à la fin de chaque saisie. Il convertit la disponibilité en minuscules et accepte uniquement «~oui~» ou «~non~». Le tarif doit être un nombre strictement positif.
+
+\rubrique{Exemple d’ajout}
+Pour la Kia Picanto immatriculée \texttt{2222-K-ma}, le programme a refusé successivement \texttt{-50}, \texttt{0} et \texttt{xyz}. Il a accepté le tarif de \textbf{280~MAD} puis transmis la fiche à \texttt{add\_vehicle()}.
+
+\clearpage
+\section{Opérations sur les véhicules enregistrés}
+Pour supprimer ou rechercher une fiche, l’utilisateur saisit une immatriculation. Si elle est inconnue, il peut recommencer ou saisir \texttt{exit} pour revenir au menu.
+\capture{main_3}{\texttt{main.py} (3/4). Traitement des choix 2 à 5 dans la boucle du menu.}
+
+\rubrique{Résultats des quatre commandes}
+\begin{tabularx}{\linewidth}{@{}clL@{}}
+\toprule
+\textbf{Choix} & \textbf{Opération} & \textbf{Exemple observé}\\
+\midrule
+2 & Supprimer & La suppression de \texttt{2222-K-ma} retire la Kia Picanto. Le parc passe de 12 à 11 véhicules.\\
+3 & Rechercher & La fiche \texttt{1414-C-ma} correspond à la Renault Clio de catégorie ECO, au tarif de 300~MAD par jour.\\
+4 & Comparer les tarifs & Le programme affiche la BMW Série~3 et son tarif journalier de 1\,300~MAD.\\
+5 & Afficher le parc & Après les deux ajouts et avant la suppression, la liste comporte 12 lignes, dont la Kia Picanto et la Ford Focus.\\
+\bottomrule
+\end{tabularx}
+
+\clearpage
+\section{Disponibilité, catégorie dominante et sauvegarde}
+Le choix 6 modifie la disponibilité d’un véhicule. Le choix 7 affiche la catégorie la plus représentée et son effectif. Le choix 0 termine la boucle après la sauvegarde.
+\capture{main_4}{\texttt{main.py} (4/4). Traitement des choix 6, 7 et 0 et appel de la fonction principale.}
+\rubrique{Exemple de modification}
+Au départ, la Renault Clio immatriculée \texttt{1414-C-ma} est indisponible. La saisie de «~peut-être~» déclenche un message d’erreur. Après le retour au menu, une recherche confirme que sa disponibilité est toujours «~non~». Avec la valeur «~oui~», la mise à jour aboutit.
+
+\rubrique{Enregistrement et redémarrage}
+À la fermeture, \texttt{save\_data()} conserve les lignes qui précèdent la liste dans \texttt{data.py}, puis réécrit la liste avec les fiches à jour. Au démarrage suivant, Python importe ces données. La Clio apparaît alors comme disponible et la Kia supprimée ne figure plus dans le parc.
+\par\medskip
+Le sujet demande de stocker les fiches dans \texttt{vehicle.txt}. Pour respecter cette consigne, il reste à lire ce fichier au démarrage et à y enregistrer les véhicules à la fermeture.
+
+\clearpage
+\section{Tests et bilan du projet}
+Les essais ont été réalisés avec Python 3.12 sur une copie du projet. Les statistiques ont d’abord été vérifiées sur les dix fiches initiales. Le dernier essai a consisté à retirer tous les véhicules pour observer le comportement du programme sur un parc vide.
+
+\rubrique{Résultats des essais}
+{\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.45cm}>{\raggedright\arraybackslash}p{4.9cm}L@{}}
+\toprule
+\textbf{Opération} & \textbf{Données ou action} & \textbf{Résultat observé}\\
+\midrule
+Tarif maximal & Choix 4 sur le parc initial & BMW Série~3 à 1\,300~MAD par jour.\\
+Catégorie dominante & Choix 7 sur le parc initial & ECO avec 4 véhicules sur 10.\\
+Recherche & \texttt{1414-C-ma} & La fiche de la Renault Clio s’affiche.\\
+\midrule
+Ajouts successifs & Kia Picanto et Ford Focus & Le parc passe de 10 à 12 véhicules.\\
+Doublon & Nouvel ajout de \texttt{2222-K-ma} & Ajout refusé. Le parc reste à 12 fiches.\\
+Tarifs invalides & \texttt{-50}, \texttt{0} et \texttt{xyz} & Les trois valeurs sont refusées.\\
+État invalide & «~peut-être~» pour la Clio & La Clio reste indisponible.\\
+État valide & «~oui~» pour la Clio & La Clio devient disponible.\\
+Suppression & \texttt{2222-K-ma} & La Kia disparaît. Il reste 11 fiches.\\
+Numéro inconnu & Recherche, suppression et modification de \texttt{9999-Z-ma} & Chaque commande signale l’absence du véhicule. Le parc reste inchangé.\\
+Redémarrage & Choix 0 puis relance & Les 11 fiches sont conservées dans \texttt{data.py}, avec la Clio disponible.\\
+\midrule
+Liste vide & Choix 5 & Le menu réapparaît sans message.\\
+Catégorie sur parc vide & Choix 7 & Aucun nom de catégorie et un effectif de 0.\\
+Tarif sur parc vide & Choix 4 & L’accès à \texttt{vehicles[0]} provoque une erreur \texttt{IndexError}.\\
+\bottomrule
+\end{tabularx}\par}
+\rubrique{Bilan}
+Les essais confirment que l’immatriculation permet de retrouver une fiche et d’éviter les doublons. Les deux statistiques correspondent au décompte et aux tarifs du parc initial.
+\par\medskip
+Deux améliorations restent à apporter. Il faut vérifier que la liste contient au moins un véhicule avant chaque affichage ou calcul et prévenir l’utilisateur si elle est vide. Il faut aussi déplacer la sauvegarde dans \texttt{vehicle.txt} pour séparer les données du code Python.
+\clearpage
+\endgroup

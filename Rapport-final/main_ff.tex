@@ -2,17 +2,27 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{babel}
+\babelprovide[main,import]{french}
+\renewcommand{\labelitemi}{\textendash}
+\renewcommand{\labelitemii}{\textendash}
 \usepackage{graphicx}
 \usepackage{geometry}
-\usepackage{xcolor}
+\usepackage[table]{xcolor}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{etoolbox}
+\usepackage{booktabs}
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
 
 \geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
-\graphicspath{{tp_tex/}}
+\graphicspath{{TP/tp_tex/}{Photo_page_garde/}}
 
 \definecolor{bleu}{RGB}{0,51,102}
 
@@ -20,11 +30,6 @@
   {\normalfont\huge\bfseries\color{bleu}}
   {\chaptertitlename\ \thechapter}{10pt}{\Huge}
 \titlespacing*{\chapter}{0pt}{0pt}{20pt}
-
-\titleformat{\section}
-  {\normalfont\Large\bfseries\color{bleu}}{\thesection}{1em}{}
-\titleformat{\subsection}
-  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
 
 \setlist[itemize]{leftmargin=*,itemsep=4pt,topsep=6pt}
 \setlist[enumerate]{leftmargin=*,itemsep=4pt,topsep=6pt}
@@ -39,27 +44,27 @@
 
 \setcounter{tocdepth}{2}
 
+\hypersetup{pdfauthor={ABDERRAHMANE HMID},pdftitle={Rapport S1 - Algorithmique et programmation Python}}
+\setlength{\emergencystretch}{2em}
 \begin{document}
 
-\tableofcontents
-\newpage
+\hypersetup{pageanchor=false}
+\input{page_de_garde}
+\hypersetup{pageanchor=true}
+\input{remerciement}
+\input{resum}
 
-% Bach \Large dial les exercices ma tkbberch lktba
-\let\Large\large
+{\setstretch{1.01}\tableofcontents\clearpage}
 
-\chapter{TP1 : Les bases de la programmation en Python}
-\input{tp_tex/tp1}
 
-\chapter{TP2 : Les structures conditionnelles}
-\input{tp_tex/tp2}
+\input{introduction}
+\begingroup
+\setlength{\emergencystretch}{2em}
+\input{TP/fusion_tp}
+\clearpage
+\endgroup
 
-\chapter{TP3 : Les boucles}
-\input{tp_tex/tp3}
-
-\chapter{TP4 : Les boucles imbriquées}
-\input{tp_tex/tp4}
-
-\chapter{TP5 : Les structures de données}
-\input{tp_tex/tp5}
+% Le tableau du parc initial se trouve dans Projet/donnees.tex.
+\input{Projet/projet}
 
 \end{document}

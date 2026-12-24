@@ -1,0 +1,13 @@
+Rapport du semestre 1 — Groupe 07
+
+Pour ouvrir le rapport dans Overleaf, importer cette archive ZIP, sélectionner
+main_ff.tex comme document principal et choisir le compilateur pdfLaTeX.
+En local, compiler deux fois avec pdfLaTeX pour actualiser la table des matières.
+
+Le fichier Projet/projet.tex contient le chapitre 6 et les légendes.
+Le fichier Projet/donnees.tex contient les dix véhicules du parc initial.
+Le dossier photo_projet_s1 regroupe les sept captures originales du code.
+Les dossiers TP et Photo_page_garde contiennent les autres éléments du rapport.
+
+Les résultats du chapitre 6 correspondent à des essais menés sur une copie
+du projet Python. Les fichiers Python d’origine ne sont pas modifiés.
